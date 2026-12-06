@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build:
+    name: build & test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install the stable toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      # Advisory: formatting and lints are not part of the shipping contract.
+      - name: Formatting (advisory)
+        continue-on-error: true
+        run: cargo fmt --all -- --check
+
+      - name: Lints (advisory)
+        continue-on-error: true
+        run: cargo clippy --all-targets
+
+      - name: Build (release)
+        run: cargo build --release
+
+      - name: Test
+        run: cargo test --release
+
+      - name: Smoke test the binary
+        run: |
+          export LB_DATA_DIR="$RUNNER_TEMP/lbdata"
+          export LB_BIND=127.0.0.1:8080
+          ./target/release/legalbrain serve &
+          for _ in $(seq 1 40); do
+            curl -fsS http://127.0.0.1:8080/healthz && break
+            sleep 0.5
+          done
+          curl -fsS http://127.0.0.1:8080/readyz
+          curl -fsS -o /dev/null -w 'index: %{http_code}\n' http://127.0.0.1:8080/
+          curl -fsS -o /dev/null -w 'app.js: %{http_code}\n' http://127.0.0.1:8080/assets/app.js
+          ./target/release/legalbrain doctor || true
+          kill %1
+
+      - name: Report the binary size
+        run: ls -lh target/release/legalbrain

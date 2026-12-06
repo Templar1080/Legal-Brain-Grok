@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="dark" />
+<title>Legal Brain — میز کار حقوقی</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-scale" viewBox="0 0 24 24">
+    <path d="M12 3v18M7 21h10M5 7h14M12 7 5 7l-2.5 6a4 4 0 0 0 5 0L5 7m14 0-2.5 6a4 4 0 0 0 5 0L19 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-scroll" viewBox="0 0 24 24">
+    <path d="M7 3h9a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3m2 5h6M9 12h6M9 16h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-magnifier" viewBox="0 0 24 24">
+    <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    <path d="m15.5 15.5 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24">
+    <path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-stamp" viewBox="0 0 24 24">
+    <path d="M9 3h6l-1 7h3a3 3 0 0 1 3 3v2H4v-2a3 3 0 0 1 3-3h3L9 3Zm-5 15h16v3H4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-gavel" viewBox="0 0 24 24">
+    <path d="m4 20 6-6M9 4l11 11-3 3L6 7l3-3Zm-3 6 3 3M14 6l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M3.5 12h17M12 3.5c2.5 2.4 2.5 14.6 0 17M12 3.5c-2.5 2.4-2.5 14.6 0 17" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  </symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24">
+    <path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4L12 3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-send" viewBox="0 0 24 24">
+    <path d="M4 12 20 4l-4 16-4-7-8-1Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24">
+    <path d="M8 12.5V8a4 4 0 0 1 8 0v8a4 4 0 0 1-8 0v-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-history" viewBox="0 0 24 24">
+    <path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 5v4h4M12 8v4l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-admin" viewBox="0 0 24 24">
+    <path d="M12 3 4 6v5c0 4.4 3.2 8 8 10 4.8-2 8-5.6 8-10V6l-8-3Zm-2 9 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24">
+    <path d="M15 5H6v14h9M13 12h7m-3-3 3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15 9-2 5-4 2 2-5 4-2Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5Zm0 15A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2V6Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" stroke="currentColor" stroke-width="1.2" opacity=".6"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a9 9 0 1 1 16 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="m12 13 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="13" r="1.6" fill="currentColor"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16v4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m14 6 4 4" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-facts" viewBox="0 0 24 24"><path d="M5 4h14M5 9h9M5 14h12M5 19h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24"><path d="M6 4v5a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v5M18 4v5a3 3 0 0 1-3 3H9a3 3 0 0 0-3 3v5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5h3M20 8V5h-3M4 16v3h3M20 16v3h-3M3 12h18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.5a3 3 0 0 1 0 5.8M17 19a5.4 5.4 0 0 0-1-3.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm9 9-9 5-9-5m18 4-9 5-9-5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-library" viewBox="0 0 24 24"><path d="M5 4v16M9.5 4v16M14 5.5 18 4l3 15-4 1.5-3-15Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-quill" viewBox="0 0 24 24"><path d="M4 20c6-1 9-4 12-9l3-5-5 3c-5 3-8 6-9 11h-1Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-evidence" viewBox="0 0 24 24"><path d="M7 3h10v18l-5-3-5 3V3Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M10 8h4M10 12h4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+  <symbol id="i-debate" viewBox="0 0 24 24"><path d="M4 5h9v7H9l-3 3v-3H4V5Zm16 5h-5v7h2l3 3v-3h2v-7h-2Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+  <symbol id="i-gate" viewBox="0 0 24 24"><path d="M5 20V8l7-4 7 4v12M9 20v-7h6v7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-extract" viewBox="0 0 24 24"><path d="M12 3v10m0 0 4-4m-4 4-4-4M4 17h16v4H4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.6 6.1 6.4.6-4.9 4.3 1.5 6.4L12 17.2 6.4 20.4l1.5-6.4L3 9.7l6.4-.6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+  <symbol id="i-memory" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-1 5.8V16a3 3 0 0 0 4 2.8V20h4v-1.2A3 3 0 0 0 17 16v-3.2A3 3 0 0 0 16 7a3 3 0 0 0-3-3H9Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 4v16" stroke="currentColor" stroke-width="1.1" opacity=".55"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8H9a4 4 0 0 0 0 4h6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 4a3 3 0 0 0-3 2.2A3 3 0 0 0 6 9a3 3 0 0 0-.6 4.8A3 3 0 0 0 8 19a3 3 0 0 0 4 1V4Zm0 0a3 3 0 0 1 3 2.2A3 3 0 0 1 18 9a3 3 0 0 1 .6 4.8A3 3 0 0 1 16 19a3 3 0 0 1-4 1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5 14h5l-1 7 8-11h-5l1-7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v10M9.5 9.5h4a1.8 1.8 0 0 1 0 3.6h-3a1.8 1.8 0 0 0 0 3.6h4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M9 7V5h6v2m-8 0 1 13h8l1-13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-teach" viewBox="0 0 24 24"><path d="M4 6h10v9H8l-4 3V6Zm12 3h4v9h-2l-2 2v-2h-2V9h2Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+
+</svg>
+
+<!-- ============================ login ============================ -->
+<section id="view-login" class="view view-login">
+  <div class="login-aurora" aria-hidden="true"></div>
+  <div class="login-shell">
+    <div class="login-brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><use href="#i-scale"/></svg>
+      </div>
+      <h1>Legal&nbsp;Brain</h1>
+      <p class="login-tag fa-only">میز کار حقوقی چند‌ایجنت&nbsp;— محرمانه، مستند، ممیزی‌شده</p>
+      <p class="login-tag en-only">A multi-agent legal desk — private, sourced, audited</p>
+      <div class="login-features">
+        <div class="feature"><svg><use href="#i-scale"/></svg><span class="fa-only">پژوهش حقوقی مستند</span><span class="en-only">Sourced research</span></div>
+        <div class="feature"><svg><use href="#i-scroll"/></svg><span class="fa-only">نقد بند‌به‌بند قرارداد</span><span class="en-only">Clause-by-clause review</span></div>
+        <div class="feature"><svg><use href="#i-shield"/></svg><span class="fa-only">کنترل تحریم و انطباق</span><span class="en-only">Sanctions &amp; compliance</span></div>
+        <div class="feature"><svg><use href="#i-gavel"/></svg><span class="fa-only">راهبرد دادرسی</span><span class="en-only">Dispute strategy</span></div>
+      </div>
+    </div>
+    <form id="login-form" class="login-card" autocomplete="on">
+      <div class="login-card-head">
+        <h2 class="fa-only">ورود به میز کار</h2>
+        <h2 class="en-only">Sign in</h2>
+        <button type="button" class="lang-toggle" id="login-lang" aria-label="change language">EN</button>
+      </div>
+      <label class="field">
+        <span class="fa-only">نام کاربری</span><span class="en-only">Username</span>
+        <input id="login-username" name="username" autocomplete="username" required spellcheck="false" />
+      </label>
+      <label class="field">
+        <span class="fa-only">گذرواژه</span><span class="en-only">Password</span>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required />
+      </label>
+      <div id="login-error" class="form-error" role="alert" hidden></div>
+      <button class="btn btn-primary btn-block" type="submit" id="login-submit">
+        <span class="fa-only">ورود</span><span class="en-only">Sign in</span>
+      </button>
+      <p class="login-note fa-only">دسترسی فقط برای کاربران ساخته‌شده توسط مدیر سامانه است. در نخستین ورود، تغییر گذرواژه الزامی است.</p>
+      <p class="login-note en-only">Access is limited to accounts created by the administrator. The first sign-in requires a password change.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============================ app ============================ -->
+<section id="view-app" class="view view-app" hidden>
+  <aside class="rail">
+    <div class="rail-head">
+      <div class="brand-mini">
+        <svg viewBox="0 0 64 64"><use href="#i-scale"/></svg>
+      </div>
+      <div class="brand-text">
+        <strong>Legal Brain</strong>
+        <span class="fa-only">میز کار حقوقی</span><span class="en-only">Legal desk</span>
+      </div>
+    </div>
+
+    <nav class="rail-nav">
+      <button class="rail-tab active" data-view="chat"><svg><use href="#i-scale"/></svg><span class="fa-only">گفت‌وگو</span><span class="en-only">Desk</span></button>
+      <button class="rail-tab" data-view="history"><svg><use href="#i-history"/></svg><span class="fa-only">سابقه</span><span class="en-only">History</span></button>
+      <button class="rail-tab" data-view="memory"><svg><use href="#i-memory"/></svg><span class="fa-only">حافظه</span><span class="en-only">Memory</span></button>
+      <button class="rail-tab" data-view="templates"><svg><use href="#i-book"/></svg><span class="fa-only">قالب‌ها</span><span class="en-only">Templates</span></button>
+      <button class="rail-tab admin-only" data-view="admin" hidden><svg><use href="#i-admin"/></svg><span class="fa-only">مدیریت</span><span class="en-only">Admin</span></button>
+    </nav>
+
+    <div class="rail-section">
+      <div class="rail-label"><span class="fa-only">ایجنت‌های شما</span><span class="en-only">Your agents</span></div>
+      <div id="agent-list" class="agent-list"></div>
+    </div>
+
+    <div class="rail-foot">
+      <div id="user-chip" class="user-chip">
+        <div class="user-avatar" id="user-avatar">?</div>
+        <div class="user-meta"><strong id="user-name">—</strong><span id="user-role">—</span></div>
+      </div>
+      <button class="icon-btn" id="btn-logout" title="sign out"><svg><use href="#i-logout"/></svg></button>
+      <button class="icon-btn" id="btn-lang" title="language">EN</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-title">
+        <h2 id="topbar-title" class="fa-only">میز کار حقوقی</h2>
+        <h2 id="topbar-title-en" class="en-only">Legal desk</h2>
+        <span class="topbar-sub" id="topbar-sub"></span>
+      </div>
+      <div class="usage-meter" title="monthly usage">
+        <div class="usage-bar"><span id="usage-fill"></span></div>
+        <span id="usage-text" class="usage-text">—</span>
+      </div>
+    </header>
+
+    <div id="banner-bootstrap" class="banner banner-warn" hidden>
+      <span class="fa-only">گذرواژهٔ مدیر هنوز همان مقدار اولیهٔ محیط است. آن را از بخش مدیریت تغییر دهید.</span>
+      <span class="en-only">The administrator password is still the bootstrap value. Change it in Admin.</span>
+      <button class="link-btn" id="banner-password"><span class="fa-only">تغییر گذرواژه</span><span class="en-only">Change password</span></button>
+    </div>
+
+    <div id="hitl-banner" class="hitl-banner" hidden>
+      <div class="hitl-text">
+        <strong id="hitl-title"></strong>
+        <span id="hitl-question"></span>
+      </div>
+      <div class="hitl-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="hitl-approve"></button>
+        <button type="button" class="btn btn-ghost btn-sm" id="hitl-reject"></button>
+      </div>
+    </div>
+
+    <div class="workspace">
+      <div class="chat-column">
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <form id="composer" class="composer">
+          <div id="scenarios" class="scenarios"></div>
+          <div id="template-strip" class="attachment-strip"></div>
+          <div id="attachment-strip" class="attachment-strip"></div>
+          <div class="composer-row">
+            <button type="button" class="icon-btn" id="btn-attach" title="attach a document">
+              <svg><use href="#i-clip"/></svg>
+            </button>
+            <button type="button" class="deep-toggle" id="btn-deep" aria-pressed="false"
+                    title="deep mode: strongest model for every specialist">
+              <svg><use href="#i-bolt"/></svg>
+              <span class="fa-only">عمیق</span><span class="en-only">Deep</span>
+            </button>
+            <textarea id="composer-input" rows="1" placeholder="پرسش حقوقی خود را بنویسید…" spellcheck="false"></textarea>
+            <button class="btn btn-primary send-btn" type="submit" id="btn-send" title="send">
+              <svg><use href="#i-send"/></svg>
+            </button>
+          </div>
+          <div class="composer-hint">
+            <span class="fa-only">این سامانه فقط کار حقوقی انجام می‌دهد؛ درخواست‌های غیرحقوقی با توضیح رد می‌شوند.</span>
+            <span class="en-only">Legal work only: non-legal requests are declined with an explanation.</span>
+          </div>
+        </form>
+      </div>
+
+      <aside class="live-column">
+        <div class="live-head">
+          <div class="live-title"><span class="live-dot"></span><span class="fa-only">جریان زندهٔ اجرا</span><span class="en-only">Live orchestration</span></div>
+          <button class="link-btn" id="btn-stage-wide" aria-pressed="false" title="نمای سازمان / Org view"><span class="fa-only">نمای سازمان</span><span class="en-only">Org view</span></button>
+          <button class="link-btn" id="btn-loop-view" aria-pressed="false" title="حلقه‌ها و دروازه‌های انسانی / Loops &amp; gates"><span class="fa-only">حلقه‌ها</span><span class="en-only">Loops</span></button>
+          <button class="link-btn" id="btn-cancel" hidden><span class="fa-only">توقف</span><span class="en-only">Stop</span></button>
+        </div>
+        <div class="stage-toolbar">
+          <span id="stage-tiers" class="stage-tiers"></span>
+          <span id="stage-cost" class="stage-cost"></span>
+        </div>
+        <div id="stage-stages" class="stage-stages"></div>
+        <div id="stage" class="stage">
+          <svg id="stage-edges" class="stage-edges" aria-hidden="true"></svg>
+          <div id="stage-nodes" class="stage-nodes"></div>
+          <div id="loop-overlay" class="loop-overlay" hidden aria-hidden="true">
+            <span class="loop-chip loop-clarify">
+              <svg><use href="#i-route"/></svg>
+              <span class="fa-only">حلقهٔ ۱ · شفاف‌سازی: JEV ↔ کاربر</span>
+              <span class="en-only">Loop 1 · Clarification: JEV ↔ user</span>
+            </span>
+            <span class="loop-chip loop-redispatch">
+              <svg><use href="#i-debate"/></svg>
+              <span class="fa-only">حلقهٔ ۲ · بازگردانی تعارض: هماهنگ‌کننده → JEV (حداکثر ۲)</span>
+              <span class="en-only">Loop 2 · Conflict re-dispatch: Orchestrator → JEV (max 2)</span>
+            </span>
+          </div>
+          <div id="graph-empty" class="graph-empty">
+            <span class="fa-only">ساختار فرمان همیشه اینجاست: JEV در بالا، متخصص‌ها زیر آن، هماهنگ‌کنندهٔ نهایی در پایین. با هر درخواست، شعبه‌هایی که کار می‌کنند روشن می‌شوند و بقیه عقب می‌نشینند.</span>
+            <span class="en-only">The command structure is always here: JEV on top, the specialists below, the Final Orchestrator at the bottom. A request lights the branches that work and lets the rest step back.</span>
+          </div>
+        </div>
+        <div class="live-feed" id="live-feed"></div>
+        <div class="document-box" id="document-box" hidden></div>
+        <div class="screening-box" id="screening-box" hidden></div>
+        <div class="sources-box" id="sources-box" hidden>
+          <div class="sources-title"><span class="fa-only">منابع بازیابی‌شده</span><span class="en-only">Retrieved sources</span></div>
+          <ol id="sources-list"></ol>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <aside id="node-panel" class="node-panel" hidden>
+    <header class="np-head">
+      <div id="np-title" class="np-title"></div>
+      <button class="icon-btn" id="np-close" title="close"><svg><use href="#i-x"/></svg></button>
+    </header>
+    <nav id="np-tabs" class="np-tabs"></nav>
+    <div id="np-body" class="np-body"></div>
+  </aside>
+</section>
+
+<!-- ============================ memory ============================ -->
+<section id="view-memory" class="view view-sub" hidden>
+  <header class="sub-head">
+    <button class="icon-btn" data-back="chat"><svg><use href="#i-x"/></svg></button>
+    <h2><span class="fa-only">حافظهٔ ایجنت‌ها</span><span class="en-only">Agent memory</span></h2>
+    <p class="sub-note">
+      <span class="fa-only">هر اصلاحی که ثبت کنید در اجراهای بعدی همان ایجنت اعمال می‌شود.</span>
+      <span class="en-only">Every correction you record is applied by that agent on later runs.</span>
+    </p>
+  </header>
+  <div id="memory-list" class="memory-list"></div>
+</section>
+
+<!-- ============================ templates ============================ -->
+<section id="view-templates" class="view view-sub" hidden>
+  <header class="sub-head">
+    <button class="icon-btn" data-back="chat"><svg><use href="#i-x"/></svg></button>
+    <h2><span class="fa-only">کتابخانهٔ قالب‌ها</span><span class="en-only">Template library</span></h2>
+    <p class="sub-note">
+      <span class="fa-only">هر ذخیره یک نسخهٔ تازه و تغییرناپذیر می‌سازد؛ مقایسه همیشه بند‌به‌بند و بر پایهٔ شمارهٔ بند است.</span>
+      <span class="en-only">Every save is a new immutable version; comparisons are clause by clause, matched by number.</span>
+    </p>
+    <button class="btn btn-primary" id="template-new">
+      <svg><use href="#i-check"/></svg>
+      <span class="fa-only">قالب تازه</span><span class="en-only">New template</span>
+    </button>
+  </header>
+  <div id="template-list" class="template-list"></div>
+  <div id="template-detail" class="template-detail" hidden></div>
+</section>
+
+<!-- ============================ history ============================ -->
+<section id="view-history" class="view view-sub" hidden>
+  <header class="sub-head">
+    <button class="icon-btn" data-back="chat"><svg><use href="#i-x"/></svg></button>
+    <h2><span class="fa-only">سابقهٔ درخواست‌ها</span><span class="en-only">Request history</span></h2>
+  </header>
+  <div id="history-list" class="history-list"></div>
+</section>
+
+<!-- ============================ admin ============================ -->
+<section id="view-admin" class="view view-admin" hidden>
+  <header class="sub-head">
+    <button class="icon-btn" data-back="chat"><svg><use href="#i-x"/></svg></button>
+    <h2><span class="fa-only">مدیریت سامانه</span><span class="en-only">Administration</span></h2>
+    <nav class="admin-tabs">
+      <button class="admin-tab active" data-tab="overview"><span class="fa-only">نمای کلی</span><span class="en-only">Overview</span></button>
+      <button class="admin-tab" data-tab="users"><span class="fa-only">کاربران</span><span class="en-only">Users</span></button>
+      <button class="admin-tab" data-tab="usage"><span class="fa-only">مصرف</span><span class="en-only">Usage</span></button>
+      <button class="admin-tab" data-tab="memory"><span class="fa-only">حافظه</span><span class="en-only">Memory</span></button>
+      <button class="admin-tab" data-tab="audit"><span class="fa-only">ممیزی</span><span class="en-only">Audit</span></button>
+    </nav>
+  </header>
+  <div class="admin-body">
+    <div id="admin-overview" class="admin-panel active"></div>
+    <div id="admin-users" class="admin-panel"></div>
+    <div id="admin-usage" class="admin-panel"></div>
+    <div id="admin-memory" class="admin-panel"></div>
+    <div id="admin-audit" class="admin-panel"></div>
+  </div>
+</section>
+
+<!-- ============================ modals ============================ -->
+<div id="modal-root" class="modal-root" hidden>
+  <div class="modal-backdrop"></div>
+  <div class="modal" role="dialog" aria-modal="true">
+    <header class="modal-head"><h3 id="modal-title"></h3><button class="icon-btn" id="modal-close"><svg><use href="#i-x"/></svg></button></header>
+    <div class="modal-body" id="modal-body"></div>
+    <footer class="modal-foot" id="modal-foot"></footer>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+<input type="file" id="file-input" accept=".txt,.md,.csv,.json,text/*" multiple hidden />
+
+<script src="/assets/app.js"></script>
+</body>
+</html>

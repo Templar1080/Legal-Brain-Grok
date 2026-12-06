@@ -1,0 +1,12 @@
+[package]
+name = "lb-brain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Agent catalog, legal-scope gate, model client, retrieval index and the multi-agent execution engine."
+
+[dependencies]
+lb-json = { path = "../lb-json" }
+lb-crypto = { path = "../lb-crypto" }
+lb-store = { path = "../lb-store" }
+lb-net = { path = "../lb-net" }

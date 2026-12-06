@@ -1,0 +1,8 @@
+[package]
+name = "lb-crypto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "SHA-256, HMAC, PBKDF2, base64, hex and CSPRNG helpers (no external crates)."
+
+[dependencies]

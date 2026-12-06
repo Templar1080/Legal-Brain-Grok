@@ -1,0 +1,10 @@
+[package]
+name = "lb-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "File-backed persistence: users, sessions, usage meters, execution records and the audit log."
+
+[dependencies]
+lb-json = { path = "../lb-json" }
+lb-crypto = { path = "../lb-crypto" }

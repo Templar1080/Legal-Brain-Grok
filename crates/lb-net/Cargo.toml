@@ -1,0 +1,9 @@
+[package]
+name = "lb-net"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Threaded HTTP/1.1 server and HTTPS client built on the standard library plus the system TLS stack."
+
+[dependencies]
+lb-json = { path = "../lb-json" }

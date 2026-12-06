@@ -1,0 +1,265 @@
+{
+  "source": "https://github.com/nejib1/Free-LLM",
+  "source_commit": "277177b",
+  "license": "MIT",
+  "snapshot": "2026-11-26T20:39:35+01:00",
+  "curated": "OpenAI-compatible chat providers with a free tier. Order is the ladder: the first configured key is tried first. No key is stored here; keys are read from the environment.",
+  "providers": [
+    {
+      "slug": "groq-cloud",
+      "name": "Groq",
+      "base_url": "https://api.groq.com/openai/v1",
+      "env": "GROQ_API_KEY",
+      "env_aliases": [],
+      "model": "openai/gpt-oss-120b",
+      "models": [
+        "openai/gpt-oss-120b",
+        "qwen/qwen3.8-27b",
+        "openai/gpt-oss-20b"
+      ],
+      "category": "permanent",
+      "rate_limit": "30 RPM; 8K TPM on most chat models (varies by model)",
+      "key_url": "https://free-llm.com/provider/groq-cloud"
+    },
+    {
+      "slug": "cerebras",
+      "name": "Cerebras",
+      "base_url": "https://api.cerebras.ai/v1",
+      "env": "CEREBRAS_API_KEY",
+      "env_aliases": [],
+      "model": "gpt-oss-120b",
+      "models": [
+        "gpt-oss-120b",
+        "qwen-3.8-27b"
+      ],
+      "category": "trial_credit",
+      "rate_limit": "5 RPM, 30K uncached / 90K total TPM, 1M tokens per hour and per day (Free Trial)",
+      "key_url": "https://free-llm.com/provider/cerebras"
+    },
+    {
+      "slug": "openrouter",
+      "name": "OpenRouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "env": "OPENROUTER_API_KEY",
+      "env_aliases": [],
+      "model": "google/gemma-4-31b-it:free",
+      "models": [
+        "google/gemma-4-31b-it:free",
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "recursive/flint-v1.0:free"
+      ],
+      "category": "renewable",
+      "rate_limit": "20 requests/minute",
+      "key_url": "https://free-llm.com/provider/openrouter"
+    },
+    {
+      "slug": "google-ai-studio",
+      "name": "Google AI Studio",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "env": "GEMINI_API_KEY",
+      "env_aliases": [
+        "GOOGLE_API_KEY",
+        "GOOGLE_AI_STUDIO_API_KEY"
+      ],
+      "model": "gemini-3.8-flash",
+      "models": [
+        "gemini-3.8-flash",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it"
+      ],
+      "category": "permanent",
+      "rate_limit": "Varies by model (per-model limits are now shown only inside AI Studio)",
+      "key_url": "https://free-llm.com/provider/google-ai-studio"
+    },
+    {
+      "slug": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "env": "NVIDIA_API_KEY",
+      "env_aliases": [],
+      "model": "z-ai/glm-5.3-flash",
+      "models": [
+        "z-ai/glm-5.3-flash",
+        "nvidia/riva-translate-4b-instruct-v2",
+        "nvidia/cosmos-reason2-8b"
+      ],
+      "category": "permanent",
+      "rate_limit": "~40 RPM (varies per model, not published)",
+      "key_url": "https://free-llm.com/provider/nvidia-nim"
+    },
+    {
+      "slug": "modelscope",
+      "name": "ModelScope",
+      "base_url": "https://api-inference.modelscope.cn/v1",
+      "env": "MODELSCOPE_API_KEY",
+      "env_aliases": [],
+      "model": "Qwen/Qwen3.8-27B",
+      "models": [
+        "Qwen/Qwen3.8-27B",
+        "nex-agi/Nex-N2.5-Pro",
+        "meituan-longcat/LongCat-Flash-Lite"
+      ],
+      "category": "permanent",
+      "rate_limit": "Concurrency limited dynamically according to platform load",
+      "key_url": "https://free-llm.com/provider/modelscope"
+    },
+    {
+      "slug": "siliconflow",
+      "name": "SiliconFlow",
+      "base_url": "https://api.siliconflow.cn/v1",
+      "env": "SILICONFLOW_API_KEY",
+      "env_aliases": [],
+      "model": "THUDM/GLM-Z1-9B-0414",
+      "models": [
+        "THUDM/GLM-Z1-9B-0414",
+        "Qwen/Qwen2.5-7B-Instruct",
+        "XingChenAGI/Xing4.0-29B"
+      ],
+      "category": "permanent",
+      "rate_limit": "Fixed limits on free models, shown in the console after login",
+      "key_url": "https://free-llm.com/provider/siliconflow"
+    },
+    {
+      "slug": "z-ai",
+      "name": "Z.AI (GLM)",
+      "base_url": "https://api.z.ai/api/paas/v4",
+      "env": "ZAI_API_KEY",
+      "env_aliases": [
+        "Z_AI_API_KEY"
+      ],
+      "model": "glm-4.6v-flash",
+      "models": [
+        "glm-4.6v-flash",
+        "glm-4.5-flash",
+        "glm-4.7-flash"
+      ],
+      "category": "permanent",
+      "rate_limit": "~1 request/second (Flash models)",
+      "key_url": "https://free-llm.com/provider/z-ai"
+    },
+    {
+      "slug": "sea-lion",
+      "name": "SEA-LION API",
+      "base_url": "https://api.sea-lion.ai/v1",
+      "env": "SEA_LION_API_KEY",
+      "env_aliases": [],
+      "model": "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+      "models": [
+        "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+        "aisingapore/Llama-SEA-LION-v3.5-70B-R"
+      ],
+      "category": "permanent",
+      "rate_limit": "10 requests/minute per user (increase on request: sealion@aisingapore.org)",
+      "key_url": "https://free-llm.com/provider/sea-lion"
+    },
+    {
+      "slug": "opentyphoon",
+      "name": "OpenTyphoon (Typhoon API)",
+      "base_url": "https://api.opentyphoon.ai/v1",
+      "env": "TYPHOON_API_KEY",
+      "env_aliases": [],
+      "model": "typhoon-v2.5-30b-a3b-instruct",
+      "models": [
+        "typhoon-v2.5-30b-a3b-instruct"
+      ],
+      "category": "permanent",
+      "rate_limit": "5 requests/second, 200 RPM (text models); 20 RPM for OCR",
+      "key_url": "https://free-llm.com/provider/opentyphoon"
+    },
+    {
+      "slug": "routeway",
+      "name": "Routeway",
+      "base_url": "https://api.routeway.ai/v1",
+      "env": "ROUTEWAY_API_KEY",
+      "env_aliases": [],
+      "model": "minimax-m3.1-flash:free",
+      "models": [
+        "minimax-m3.1-flash:free",
+        "muse-glimmer-30b:free"
+      ],
+      "category": "permanent",
+      "rate_limit": "5 RPM on :free models",
+      "key_url": "https://free-llm.com/provider/routeway"
+    },
+    {
+      "slug": "kilo-gateway",
+      "name": "Kilo AI Gateway",
+      "base_url": "https://ai-gateway.kilo.ai/api/v1",
+      "env": "KILO_API_KEY",
+      "env_aliases": [],
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "models": [
+        "nvidia/nemotron-3.5-lightning:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "reflection/beam-free"
+      ],
+      "category": "permanent",
+      "rate_limit": "200 requests/hour per IP on free models (anonymous use allowed)",
+      "key_url": "https://free-llm.com/provider/kilo-gateway"
+    },
+    {
+      "slug": "ovh-ai",
+      "name": "OVH AI Endpoints",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "env": "OVH_AI_API_KEY",
+      "env_aliases": [],
+      "model": "gpt-oss-120b",
+      "models": [
+        "gpt-oss-120b",
+        "Qwen2.5-VL-72B-Instruct",
+        "Mistral-Small-3.2-24B-Instruct-2506"
+      ],
+      "category": "permanent",
+      "rate_limit": "2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go)",
+      "key_url": "https://free-llm.com/provider/ovh-ai"
+    },
+    {
+      "slug": "hyperbolic",
+      "name": "Hyperbolic",
+      "base_url": "https://api.hyperbolic.ai/inference/v1",
+      "env": "HYPERBOLIC_API_KEY",
+      "env_aliases": [],
+      "model": "deepseek-v4-flash-0731",
+      "models": [
+        "deepseek-v4-flash-0731",
+        "qwen3.8-27b",
+        "mimo-v2.6-flash"
+      ],
+      "category": "trial_credit",
+      "rate_limit": "300 requests/minute per API key",
+      "key_url": "https://free-llm.com/provider/hyperbolic"
+    },
+    {
+      "slug": "ai-horde",
+      "name": "AI Horde (OpenAI-compatible front)",
+      "base_url": "https://oai.aihorde.net/v1",
+      "env": "AI_HORDE_API_KEY",
+      "env_aliases": [],
+      "model": "koboldcpp/gemma-4-E4B-it",
+      "models": [
+        "koboldcpp/gemma-4-E4B-it",
+        "koboldcpp/Qwen3-4B",
+        "koboldcpp/Llama-3.2-1B-Instruct"
+      ],
+      "category": "permanent",
+      "rate_limit": "Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority",
+      "key_url": "https://free-llm.com/provider/ai-horde"
+    },
+    {
+      "slug": "pollinations-ai",
+      "name": "Pollinations.ai",
+      "base_url": "https://gen.pollinations.ai/v1",
+      "env": "POLLINATIONS_API_KEY",
+      "env_aliases": [],
+      "model": "openai/gpt-oss-20b",
+      "models": [
+        "openai/gpt-oss-20b",
+        "mistralai/mistral-large-3",
+        "moonshotai/kimi-k2.6"
+      ],
+      "category": "permanent",
+      "rate_limit": "API key required (anonymous access removed); no card",
+      "key_url": "https://free-llm.com/provider/pollinations-ai"
+    }
+  ]
+}

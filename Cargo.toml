@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/lb-json",
+    "crates/lb-crypto",
+    "crates/lb-net",
+    "crates/lb-store",
+    "crates/lb-brain",
+    "crates/lb-api",
+    "crates/legalbrain",
+]
+
+[workspace.package]
+version = "2.0.0"
+edition = "2021"
+license = "Proprietary"
+
+# Legal Brain is a zero-dependency project: every crate below compiles from
+# this workspace with no third-party code. The release profile is tuned for a
+# small, fast, low-memory server binary.
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+# Unwinding stays on so a panicking handler is contained by the server's
+# per-request catch_unwind instead of killing the process.
+strip = true

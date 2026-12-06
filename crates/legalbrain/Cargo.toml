@@ -1,0 +1,14 @@
+[package]
+name = "legalbrain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Legal Brain server binary."
+
+[dependencies]
+lb-json = { path = "../lb-json" }
+lb-crypto = { path = "../lb-crypto" }
+lb-net = { path = "../lb-net" }
+lb-store = { path = "../lb-store" }
+lb-brain = { path = "../lb-brain" }
+lb-api = { path = "../lb-api" }
